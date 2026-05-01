@@ -7,8 +7,9 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class ActivityServiceApplication {
 
 	public static void main(String[] args) {
-		System.out.println("Hello world ");
+
 		SpringApplication.run(ActivityServiceApplication.class, args);
+		System.out.println(" contact info  push feature  repo");
 	}
 
 }
